@@ -107,7 +107,7 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
 
 ::: {.columns}
 ::: {.column-main}
-👋 I am a graduate student at the University of British Columbia. I am interested in understanding what models learn and how they acquire representations. I am also interested in the applications of AI in science and society.
+👋 I am a graduate student at the University of British Columbia. I am interested in understanding how models represent the world and how they acquire such representations. I am also interested in the applications of AI in science and society.
 
 - Advised by [Dr. Christos Thrampoulidis](https://sites.google.com/view/cthrampo/home).  
 
@@ -241,12 +241,17 @@ Investigated how noise and diversity in the training data affect the internal re
 :::
 :::
 
+#### **Service**
+
+Reviewer: ICLR 2026
 
 #### **Other Highlights**
 
-- Research Awards: [3X Undergraduate Research Award: WLIURA](https://students.ubc.ca/career/work-learn-international-undergraduate-research-awards/), [Advanced Machine Learning Network: AML-TN](https://amltn.cs.ubc.ca/ubc-students/)
+- Graduate Research Awards: [2X UBC Masters Awards](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities)
+- Undergraduate Research Awards: [3X Undergraduate Research Award: WLIURA](https://students.ubc.ca/career/work-learn-international-undergraduate-research-awards/), [Advanced Machine Learning Network: AML-TN](https://amltn.cs.ubc.ca/ubc-students/)
 - Invited Talk: [BC Cancer Summit 2025](https://bccancersummit.ca/): "AI for Cancer Care"
 - President of the [UBC AI Club](https://ubcaiclub.github.io/) (2025-2026)
 - ML Lead at [UBC Uncrewed Aircraft Systems](https://ubcuas.com/) (2024 - 2025)
 - AI and Automation Developer at [Lux Bio](https://www.luxbio.ca/technology) (co-op, Sep 24 – May 25): Applied AI drug discovery and automation for bioprocess engineering.
 - Instrumentation member at [UBC Biological Internet of Things](https://ubcbiot.com/) (May 25 - Present)
+
