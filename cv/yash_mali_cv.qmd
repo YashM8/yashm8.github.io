@@ -92,6 +92,12 @@ format:
 
   Developed a novel test time adaptation objective based on the attention mechanism to improve robustness to corruptions. Accepted to Test-Time Updates and Catch, Adapt, and Operate **workshops at ICLR**.
 
+- Einhorn, T., **Mali, Y.**, Nelson, L. **2026**
+
+  *What do language models know about the past? Recovering perspectival knowledge using large-scale language models.* **Text as Data (TADA)**.
+
+  Designed and conducted the initial proof-of-concept experiments that established the project's feasibility.
+
 - **Mali, Y.**, Zeng, J., Heo, K., Zhang, G., Chen, J., Keramatian, K., Saraf, G., Solmi, M., Tam, E., Parikh, S., Schaffer, A., Beaulieu, S., Ng, R., Yatham, L. N., and Nunez, J.-J. **2026**
 
   *A Chatbot for the Management of Bipolar Disorder: Using Retrieval-Augmented Generation with an Open-Weight Large Language Model to Answer Clinical Questions Based on the CANMAT and ISBD 2018 Guidelines.* **Canadian Journal of Psychiatry.**
