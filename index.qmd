@@ -11,6 +11,8 @@ format:
     favicon: images/favicon.ico
     include-in-header:
       text: |
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
         <meta name="google-site-verification" content="uf2ILnjfrgwo5vodu64OiVqERhoIw5fBKtGctMf-IMQ" />
         <meta name="description" content="Yash Mali is a Machine Learning AI researcher at UBC">
         <meta property="og:title" content="Yash Mali | Machine Learning Researcher">
@@ -53,7 +55,7 @@ orcid: "0009-0003-0274-1072"
 website:
   site-url: "https://yashm8.github.io"
 
-email: "ymali@student.ubc.ca"
+email: "ymali@ece.ubc.ca"
 
 linkedin: "https://www.linkedin.com/in/yash-mali-ubc"
 
@@ -91,6 +93,10 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
   .authors { color: #000; }
   .authors strong { color: var(--site-fg); }
 
+  .social-links p { display: flex; flex-wrap: wrap; gap: 1.4rem; align-items: center; }
+  .social-links i { font-size: 1.5rem; }
+  .social-links a { text-decoration: none; }
+
   hr {
     margin: 1rem 0 !important;
     opacity: 0.2;
@@ -120,13 +126,16 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
 [//]: # (  - [Dr. Laura Nelson]&#40;https://sociology.ubc.ca/profile/laura-nelson/&#41;, [Dr. Jonathan Graves]&#40;https://economics.ubc.ca/profile/jonathan-graves/&#41;, and [Dr. Julia Harten]&#40;https://scarp.ubc.ca/directory/julia-harten/&#41; on social and educational applications of AI.)
 
 
-**Email:** [ymali@student.ubc.ca](mailto:ymali@student.ubc.ca) /
-[Google Scholar](https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ) /
-[LinkedIn](https://www.linkedin.com/in/yash-mali-ubc) /
-[GitHub](https://github.com/yashm8) /
-[CV](cv/yash_mali_cv.pdf) /
-[arXiv](http://arxiv.org/a/mali_y_1) /
-[Blog](blog.html)
+<div class="social-links">
+<span><strong>Email:</strong> <a href="mailto:ymali@ece.ubc.ca">ymali@ece.ubc.ca</a></span>
+<a href="https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
+<a href="https://www.linkedin.com/in/yash-mali-ubc" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+<a href="https://github.com/yashm8" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+<a href="cv/yash_mali_cv.pdf">CV</a>
+<a href="https://openreview.net/profile?id=~Yash_Mali1">OpenReview</a>
+<a href="http://arxiv.org/a/mali_y_1" title="arXiv" aria-label="arXiv"><i class="ai ai-arxiv"></i></a>
+<a href="blog.html">Blog</a>
+</div>
 :::
 
 ::: {.column-side}
@@ -249,6 +258,7 @@ Reviewer: ICLR 2026
 
 - Graduate Research Awards: [2X UBC Masters Awards](https://www.grad.ubc.ca/scholarships-awards-funding/award-opportunities)
 - Undergraduate Research Awards: [3X Undergraduate Research Award: WLIURA](https://students.ubc.ca/career/work-learn-international-undergraduate-research-awards/), [Advanced Machine Learning Network: AML-TN](https://amltn.cs.ubc.ca/ubc-students/)
+- [UBC Science Featured Student](https://sciencecoop.ubc.ca/chronichles/Yash-Mali)
 - Invited Talk: [BC Cancer Summit 2025](https://bccancersummit.ca/): "AI for Cancer Care"
 - President of the [UBC AI Club](https://ubcaiclub.github.io/) (2025-2026)
 - ML Lead at [UBC Uncrewed Aircraft Systems](https://ubcuas.com/) (2024 - 2025)
