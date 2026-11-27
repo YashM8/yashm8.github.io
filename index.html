@@ -116,6 +116,20 @@ ul.task-list li input[type="checkbox"] {
   .column-main { flex: 3; }
   .column-side { flex: 1; }
 
+  /* Paper rows: top-aligned, uniform thumbnails */
+  .columns:has(> .column) { align-items: flex-start; }
+  .column img {
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+  }
+  .column p { margin-bottom: 0.5rem; }
+  .venue { font-style: italic; color: #6b6b6b; }
+  .authors { color: #000; }
+  .authors strong { color: var(--site-fg); }
+
   hr {
     margin: 1rem 0 !important;
     opacity: 0.2;
@@ -123,12 +137,15 @@ ul.task-list li input[type="checkbox"] {
 
   @media (max-width: 48rem) {
     .columns { display: block !important; }
-    .column-main, .column-side { width: 100% !important; margin-bottom: 2rem; }
+    .column-main, .column-side, .column { width: 100% !important; margin-bottom: 1rem; }
+    .content { padding: 5rem 1.25rem 1rem; }
+    .column-side img { max-width: 180px; border-radius: 50%; display: block; margin: 0 auto; }
+    .column img { max-width: 300px; }
   }
 </style>
 <div class="columns page-columns page-full">
 <div class="column-main">
-<p>👋 I am a graduate student at the University of British Columbia. I am broadly interested in understanding what models learn and studying their robustness under distribution shift. I am also interested in the applications of AI in science and society.</p>
+<p>👋 I am a graduate student at the University of British Columbia. I am interested in understanding what models learn and how they acquire representations. I am also interested in the applications of AI in science and society.</p>
 <ul>
 <li>Advised by <a href="https://sites.google.com/view/cthrampo/home">Dr.&nbsp;Christos Thrampoulidis</a>.</li>
 </ul>
@@ -144,8 +161,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:25%;">
 <p><img src="images/looksharp.png" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
-<p><strong>LookSharp: Attention Entropy Minimization for Test-Time Adaptation</strong>: <em>ICLR Workshops TTU &amp; CAO 2026</em></p>
-<p><strong>Yash Mali</strong>, Evan Shelhamer</p>
+<p><strong>LookSharp: Attention Entropy Minimization for Test-Time Adaptation</strong><br>
+<span class="venue">ICLR Workshops TTU &amp; CAO 2026</span></p>
+<p><span class="authors"><strong>Yash Mali</strong>, Evan Shelhamer</span></p>
 <p>We minimize the entropy of CLS-to-patch attention in the final layer as a novel test-time loss, encouraging the model to maintain focused attention on shifted data. <a href="https://arxiv.org/abs/2511.18925">Paper</a> / <a href="https://github.com/YashM8/looksharp">Code</a> / <a href="https://sites.google.com/view/iclr-2026-workshop-cao/accepted-papers-showcase">Poster</a></p>
 </div>
 </div>
@@ -154,8 +172,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:25%;">
 <p><img src="images/praxis.gif" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
-<p><strong>prAxIs UBC: Developing AI education modules in Faculty of Arts Courses</strong>: <em>Conference on Teaching and Research in Economic Education Workshop, 2026</em></p>
-<p>Jonathan Graves, Laura Nelson, and prAxIs Contributors (including <strong>Yash Mali</strong>)</p>
+<p><strong>prAxIs UBC: Developing AI education modules in Faculty of Arts Courses</strong><br>
+<span class="venue">Conference on Teaching and Research in Economic Education Workshop, 2026</span></p>
+<p><span class="authors">Jonathan Graves, Laura Nelson, and prAxIs Contributors (including <strong>Yash Mali</strong>)</span></p>
 <p>AI education in the Faculty of Arts. Building modules that teach students how to use AI to solve real problems in the arts. <a href="https://ubcecon.github.io/praxis-ubc/">Website</a></p>
 </div>
 </div>
@@ -164,8 +183,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:25%;">
 <p><img src="images/canmat_nlp.png" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
-<p><strong>A Chatbot for the Management of Bipolar Disorder</strong>: <em>Canadian Journal of Psychiatry</em></p>
-<p><strong>Yash Mali</strong>, Zejiao Zeng, Kayoung Heo, Grace Zhang, Antarip Kashyap, Jincheng Chen, Kamyar Keramatian, Gayatri Saraf, Marco Solmi, Edwin Tam, Sagar V. Parikh, Ayal Schaffer, Serge Beaulieu, Raymond Ng, Lakshmi N. Yatham, John-Jose Nunez</p>
+<p><strong>A Chatbot for the Management of Bipolar Disorder</strong><br>
+<span class="venue">Canadian Journal of Psychiatry</span></p>
+<p><span class="authors"><strong>Yash Mali</strong>, Zejiao Zeng, Kayoung Heo, Grace Zhang, Antarip Kashyap, Jincheng Chen, Kamyar Keramatian, Gayatri Saraf, Marco Solmi, Edwin Tam, Sagar V. Parikh, Ayal Schaffer, Serge Beaulieu, Raymond Ng, Lakshmi N. Yatham, John-Jose Nunez</span></p>
 <p>Agentic LLM system for doctors that provides fast and accurate medical recommendations with reference from reliable sources (Co-op, May 25 - Aug 25). <a href="https://nunezlab.ca/">Nunez Lab</a> / <a href="https://www.medrxiv.org/content/10.64898/2025.11.30.25341311v2">Paper</a> / <a href="https://cic.ubc.ca/project/ai-powered-clinical-guideline-assistant/">Summary</a></p>
 </div>
 </div>
@@ -174,8 +194,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:25%;">
 <p><img src="images/bccrc.png" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
-<p><strong>Investigating fine-tuning versus zero-shot learning for general large language models when predicting cancer survival from initial oncology consultation documents</strong>: <em>ESMO Digital Oncology, 2026</em></p>
-<p>Tejas Phaterpekar, Zejiao Zeng, <strong>Yash Mali</strong>, Bonnie Leung, Carol Ho, Raymond Ng, Alan T Bates, John-Jose Nunez</p>
+<p><strong>Investigating fine-tuning versus zero-shot learning for general large language models when predicting cancer survival from initial oncology consultation documents</strong><br>
+<span class="venue">ESMO Digital Oncology, 2026</span></p>
+<p><span class="authors">Tejas Phaterpekar, Zejiao Zeng, <strong>Yash Mali</strong>, Bonnie Leung, Carol Ho, Raymond Ng, Alan T Bates, John-Jose Nunez</span></p>
 <p>LLM fine-tuning for survival prediction. (Co-op, May 25 - Aug 25). <a href="https://www.esmorwd.org/article/S2949-8201(26)00022-6/fulltext">Paper</a></p>
 </div>
 </div>
@@ -184,8 +205,9 @@ ul.task-list li input[type="checkbox"] {
 <div class="column" style="width:25%;">
 <p><img src="images/starch.png" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
-<p><strong>A particle cohort study (ParCS) of the impact of glucose and sucrose solutions on the kinetics of starch gelatinization</strong>: <em>Food Hydrocolloids, 2026</em></p>
-<p>Lily Santos O’Keefe, <strong>Yash Mali</strong>, John Frostad</p>
+<p><strong>A particle cohort study (ParCS) of the impact of glucose and sucrose solutions on the kinetics of starch gelatinization</strong><br>
+<span class="venue">Food Hydrocolloids, 2026</span></p>
+<p><span class="authors">Lily Santos O’Keefe, <strong>Yash Mali</strong>, John Frostad</span></p>
 <p>Contributed particle tracking software for tracking starch particles to study the kinetics of starch gelatinization (Co-op, May 24 - Aug 24). <a href="https://food.chbe.ubc.ca/people2/">Frostad Lab</a> / <a href="https://www.sciencedirect.com/science/article/pii/S0268005X2600041X">Paper</a> / <a href="https://github.com/YashM8/Track">Code</a></p>
 </div>
 </div>
@@ -198,7 +220,7 @@ ul.task-list li input[type="checkbox"] {
 <p><img src="images/statsfacts.png" class="img-fluid" style="width:100.0%"></p>
 </div><div class="column" style="width:75%;">
 <p><strong>Undergraduate Thesis</strong></p>
-<p><strong>Yash Mali</strong>, Tina Behnia, Christos Thrampoulidis</p>
+<p><span class="authors"><strong>Yash Mali</strong>, Tina Behnia, Christos Thrampoulidis</span></p>
 <p>Investigated how noise and diversity in the training data affect the internal representations and factual recall of autoregressive language models.</p>
 </div>
 </div>
@@ -209,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Research Awards: <a href="https://students.ubc.ca/career/work-learn-international-undergraduate-research-awards/">3X Undergraduate Research Award: WLIURA</a>, <a href="https://amltn.cs.ubc.ca/ubc-students/">Advanced Machine Learning Network: AML-TN</a></li>
 <li>Invited Talk: <a href="https://bccancersummit.ca/">BC Cancer Summit 2025</a>: “AI for Cancer Care”</li>
 <li>President of the <a href="https://ubcaiclub.github.io/">UBC AI Club</a> (2025-2026)</li>
-<li>ML Lead at <a href="https://ubcuas.com/">UBC Uncrewed Aircraft Systems</a></li>
+<li>ML Lead at <a href="https://ubcuas.com/">UBC Uncrewed Aircraft Systems</a> (2024 - 2025)</li>
 <li>AI and Automation Developer at <a href="https://www.luxbio.ca/technology">Lux Bio</a> (co-op, Sep 24 – May 25): Applied AI drug discovery and automation for bioprocess engineering.</li>
 <li>Instrumentation member at <a href="https://ubcbiot.com/">UBC Biological Internet of Things</a> (May 25 - Present)</li>
 </ul>

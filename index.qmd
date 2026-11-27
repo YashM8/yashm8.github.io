@@ -77,6 +77,20 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
   .column-main { flex: 3; }
   .column-side { flex: 1; }
 
+  /* Paper rows: top-aligned, uniform thumbnails */
+  .columns:has(> .column) { align-items: flex-start; }
+  .column img {
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+  }
+  .column p { margin-bottom: 0.5rem; }
+  .venue { font-style: italic; color: #6b6b6b; }
+  .authors { color: #000; }
+  .authors strong { color: var(--site-fg); }
+
   hr {
     margin: 1rem 0 !important;
     opacity: 0.2;
@@ -84,13 +98,16 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
 
   @media (max-width: 48rem) {
     .columns { display: block !important; }
-    .column-main, .column-side { width: 100% !important; margin-bottom: 2rem; }
+    .column-main, .column-side, .column { width: 100% !important; margin-bottom: 1rem; }
+    .content { padding: 5rem 1.25rem 1rem; }
+    .column-side img { max-width: 180px; border-radius: 50%; display: block; margin: 0 auto; }
+    .column img { max-width: 300px; }
   }
 </style>
 
 ::: {.columns}
 ::: {.column-main}
-👋 I am a graduate student at the University of British Columbia. I am broadly interested in understanding what models learn and studying their robustness under distribution shift. I am also interested in the applications of AI in science and society.
+👋 I am a graduate student at the University of British Columbia. I am interested in understanding what models learn and how they acquire representations. I am also interested in the applications of AI in science and society.
 
 - Advised by [Dr. Christos Thrampoulidis](https://sites.google.com/view/cthrampo/home).  
 
@@ -127,9 +144,10 @@ google-scholar: "https://scholar.google.com/citations?hl=en&user=NOvveC4AAAAJ"
 :::
 
 ::: {.column width="75%"}
-**LookSharp: Attention Entropy Minimization for Test-Time Adaptation**: *ICLR Workshops TTU & CAO 2026*
+**LookSharp: Attention Entropy Minimization for Test-Time Adaptation**\
+[ICLR Workshops TTU & CAO 2026]{.venue}
 
-**Yash Mali**, Evan Shelhamer
+[**Yash Mali**, Evan Shelhamer]{.authors}
 
 We minimize the entropy of CLS-to-patch attention in the final layer as a novel test-time loss, encouraging the model to maintain focused attention on shifted data. [Paper](https://arxiv.org/abs/2511.18925) / [Code](https://github.com/YashM8/looksharp) / [Poster](https://sites.google.com/view/iclr-2026-workshop-cao/accepted-papers-showcase)
 :::
@@ -143,9 +161,10 @@ We minimize the entropy of CLS-to-patch attention in the final layer as a novel 
 :::
 
 ::: {.column width="75%"}
-**prAxIs UBC: Developing AI education modules in Faculty of Arts Courses**: *Conference on Teaching and Research in Economic Education Workshop, 2026* 
+**prAxIs UBC: Developing AI education modules in Faculty of Arts Courses**\
+[Conference on Teaching and Research in Economic Education Workshop, 2026]{.venue}
 
-Jonathan Graves, Laura Nelson, and prAxIs Contributors (including **Yash Mali**)
+[Jonathan Graves, Laura Nelson, and prAxIs Contributors (including **Yash Mali**)]{.authors}
 
 AI education in the Faculty of Arts. Building modules that teach students how to use AI to solve real problems in the arts. [Website](https://ubcecon.github.io/praxis-ubc/) 
 :::
@@ -159,9 +178,10 @@ AI education in the Faculty of Arts. Building modules that teach students how to
 :::
 
 ::: {.column width="75%"}
-**A Chatbot for the Management of Bipolar Disorder**: *Canadian Journal of Psychiatry*
+**A Chatbot for the Management of Bipolar Disorder**\
+[Canadian Journal of Psychiatry]{.venue}
 
-**Yash Mali**, Zejiao Zeng, Kayoung Heo, Grace Zhang, Antarip Kashyap, Jincheng Chen, Kamyar Keramatian, Gayatri Saraf, Marco Solmi, Edwin Tam, Sagar V. Parikh, Ayal Schaffer, Serge Beaulieu, Raymond Ng, Lakshmi N. Yatham, John-Jose Nunez
+[**Yash Mali**, Zejiao Zeng, Kayoung Heo, Grace Zhang, Antarip Kashyap, Jincheng Chen, Kamyar Keramatian, Gayatri Saraf, Marco Solmi, Edwin Tam, Sagar V. Parikh, Ayal Schaffer, Serge Beaulieu, Raymond Ng, Lakshmi N. Yatham, John-Jose Nunez]{.authors}
 
 Agentic LLM system for doctors that provides fast and accurate medical recommendations with reference from reliable sources (Co-op, May 25 - Aug 25). [Nunez Lab](https://nunezlab.ca/) / [Paper](https://www.medrxiv.org/content/10.64898/2025.11.30.25341311v2) / [Summary](https://cic.ubc.ca/project/ai-powered-clinical-guideline-assistant/)
 
@@ -177,9 +197,10 @@ Agentic LLM system for doctors that provides fast and accurate medical recommend
 :::
 
 ::: {.column width="75%"}
-**Investigating fine-tuning versus zero-shot learning for general large language models when predicting cancer survival from initial oncology consultation documents**: *ESMO Digital Oncology, 2026*
+**Investigating fine-tuning versus zero-shot learning for general large language models when predicting cancer survival from initial oncology consultation documents**\
+[ESMO Digital Oncology, 2026]{.venue}
 
-Tejas Phaterpekar, Zejiao Zeng, **Yash Mali**, Bonnie Leung, Carol Ho, Raymond Ng, Alan T Bates, John-Jose Nunez
+[Tejas Phaterpekar, Zejiao Zeng, **Yash Mali**, Bonnie Leung, Carol Ho, Raymond Ng, Alan T Bates, John-Jose Nunez]{.authors}
 
 LLM fine-tuning for survival prediction. (Co-op, May 25 - Aug 25). [Paper](https://www.esmorwd.org/article/S2949-8201(26)00022-6/fulltext) 
 :::
@@ -193,9 +214,10 @@ LLM fine-tuning for survival prediction. (Co-op, May 25 - Aug 25). [Paper](https
 :::
 
 ::: {.column width="75%"}
-**A particle cohort study (ParCS) of the impact of glucose and sucrose solutions on the kinetics of starch gelatinization**: *Food Hydrocolloids, 2026*
+**A particle cohort study (ParCS) of the impact of glucose and sucrose solutions on the kinetics of starch gelatinization**\
+[Food Hydrocolloids, 2026]{.venue}
 
-Lily Santos O'Keefe, **Yash Mali**, John Frostad
+[Lily Santos O'Keefe, **Yash Mali**, John Frostad]{.authors}
 
 Contributed particle tracking software for tracking starch particles to study the kinetics of starch gelatinization (Co-op, May 24 - Aug 24). [Frostad Lab](https://food.chbe.ubc.ca/people2/) / [Paper](https://www.sciencedirect.com/science/article/pii/S0268005X2600041X) / [Code](https://github.com/YashM8/Track)
 :::
@@ -213,7 +235,7 @@ Contributed particle tracking software for tracking starch particles to study th
 ::: {.column width="75%"}
 **Undergraduate Thesis**
 
-**Yash Mali**, Tina Behnia, Christos Thrampoulidis
+[**Yash Mali**, Tina Behnia, Christos Thrampoulidis]{.authors}
 
 Investigated how noise and diversity in the training data affect the internal representations and factual recall of autoregressive language models. 
 :::
@@ -225,6 +247,6 @@ Investigated how noise and diversity in the training data affect the internal re
 - Research Awards: [3X Undergraduate Research Award: WLIURA](https://students.ubc.ca/career/work-learn-international-undergraduate-research-awards/), [Advanced Machine Learning Network: AML-TN](https://amltn.cs.ubc.ca/ubc-students/)
 - Invited Talk: [BC Cancer Summit 2025](https://bccancersummit.ca/): "AI for Cancer Care"
 - President of the [UBC AI Club](https://ubcaiclub.github.io/) (2025-2026)
-- ML Lead at [UBC Uncrewed Aircraft Systems](https://ubcuas.com/) 
+- ML Lead at [UBC Uncrewed Aircraft Systems](https://ubcuas.com/) (2024 - 2025)
 - AI and Automation Developer at [Lux Bio](https://www.luxbio.ca/technology) (co-op, Sep 24 – May 25): Applied AI drug discovery and automation for bioprocess engineering.
 - Instrumentation member at [UBC Biological Internet of Things](https://ubcbiot.com/) (May 25 - Present)
